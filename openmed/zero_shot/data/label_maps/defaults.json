@@ -17,6 +17,7 @@
   "dermatology": ["SkinLesion", "Morphology", "Distribution", "Anatomy"],
   "ophthalmology": ["EyeFinding", "VisualAcuity", "IntraocularPressure", "Anatomy"],
   "generic": ["Person", "Organization", "Location", "Date"],
-  "anesthesia": ["AnesthesiaType", "AnestheticAgent", "AirwayManagement", "ASAClass", "MonitoringModality", "IntraoperativeEvent"],
-  "nutrition_diet": ["DietType", "NutritionTarget", "Supplement", "FeedingRoute", "IntakeFinding", "NutritionalStatus", "FluidRestriction"]
+  "nutrition_diet": ["DietType", "NutritionTarget", "Supplement", "FeedingRoute", "IntakeFinding", "NutritionalStatus", "FluidRestriction"],
+  "immunization" : ["VaccineName", "DoseNumber", "AdministrationRoute", "AdministrationSite", "VaccineLot", "AdministrationDate", "VaccineSeries"],
+  "anesthesia": ["AnesthesiaType", "AnestheticAgent", "AirwayManagement", "ASAClass", "MonitoringModality", "IntraoperativeEvent"]
 }
