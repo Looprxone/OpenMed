@@ -1,5 +1,29 @@
-"""Structured data privacy package for section 4.2.
+"""Structured data privacy and quality utilities."""
 
-Intended contents include column classification, k-anonymity, l-diversity,
-t-closeness, and differential privacy capabilities.
-"""
+from .quality import (
+    DomainGroundingCoverage,
+    NoteQualityProfile,
+    ProfileIssue,
+    QualityCheck,
+    QualityGateError,
+    QualityProfileReport,
+    assert_profile_gate,
+    load_profile_jsonl,
+    load_profile_jsonl_text,
+    profile_extracted_batch,
+    render_profile_summary,
+)
+
+__all__ = [
+    "DomainGroundingCoverage",
+    "NoteQualityProfile",
+    "ProfileIssue",
+    "QualityCheck",
+    "QualityGateError",
+    "QualityProfileReport",
+    "assert_profile_gate",
+    "load_profile_jsonl",
+    "load_profile_jsonl_text",
+    "profile_extracted_batch",
+    "render_profile_summary",
+]
